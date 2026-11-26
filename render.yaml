@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: les-delices-de-sacha
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
